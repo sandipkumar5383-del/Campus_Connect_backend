@@ -23,7 +23,7 @@ const {
 const app = express();
 
 // MongoDB Connection
-mongoose.connect('mongodb://localhost:27017/campus_connect')
+mongoose.connect('mongodb+srv://sandipkumar5383_db_user:Sandip123@campusconnect.fwkl6gg.mongodb.net/campus_connect')
     .then(() => console.log('MongoDB connected'))
     .catch(err => console.log('MongoDB Error:', err));
 
